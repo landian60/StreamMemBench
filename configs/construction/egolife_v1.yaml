@@ -1,0 +1,19 @@
+source:
+  prepared_segment_dir: data/streammembench_v1/segments
+  dense_caption_path: data/source/egolife_text/dense_caption.json
+  transcript_path: data/source/egolife_text/transcript.json
+  language: cn
+
+construction:
+  segment_output_dir: results/construction/segments
+  evidence_output_dir: results/construction/evidence_tasks
+  log_output_dir: results/construction/construction_logs
+  builder_prompt: prompts/zh/construction/evidence_task_builder.md
+  reviewer_prompt: prompts/zh/construction/evidence_revision_reviewer.md
+
+llm:
+  model: ${LLM_MODEL:-deepseek-v4-pro}
+  base_url: ${LLM_BASE_URL:-https://api.deepseek.com}
+  api_key: ${LLM_API_KEY:-}
+  timeout_s: 180
+  max_tokens: 8192

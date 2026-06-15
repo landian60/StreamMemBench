@@ -1,0 +1,11 @@
+memory_systems:
+  mem0:
+    path: baselines/mem0
+    user_id: streammembench
+    state_dir: results/memory_state/mem0
+    infer: false
+    store_interactions: true
+    embedding:
+      provider: huggingface
+      model: BAAI/bge-m3
+      dims: 1024

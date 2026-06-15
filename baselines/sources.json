@@ -1,0 +1,50 @@
+{
+  "a_mem": {
+    "repository": "https://github.com/agiresearch/A-mem.git",
+    "commit": "086e5ea2e4773e8f3659e53aba062e7bedf804e5",
+    "local_path": "baselines/a-mem",
+    "ignored": true,
+    "install": "python -m pip install -e baselines/a-mem",
+    "local_modifications_required": false
+  },
+  "evermemos": {
+    "repository": "https://github.com/lipps/EverMemOS.git",
+    "commit": "640a628b0017f799dcf3c50c477bf54139478d1e",
+    "local_path": "baselines/evermemos",
+    "ignored": true,
+    "install": "Follow the upstream Docker/service setup and expose port 8001",
+    "local_modifications_required": false
+  },
+  "mem0": {
+    "repository": "https://github.com/mem0ai/mem0.git",
+    "commit": "a623cfaf76ae7379a58be1e837f8a88a9b15a184",
+    "local_path": "baselines/mem0",
+    "ignored": true,
+    "install": "python -m pip install -e baselines/mem0",
+    "local_modifications_required": false
+  },
+  "memoryos": {
+    "repository": "https://github.com/BAI-LAB/MemoryOS.git",
+    "commit": "5acbe2725ae29bfb87b9e982e264f42ff8a12aa8",
+    "local_path": "baselines/memoryos",
+    "ignored": true,
+    "install": "python -m pip install -r baselines/memoryos/memoryos-pypi/requirements.txt",
+    "local_modifications_required": false
+  },
+  "memos": {
+    "repository": "https://github.com/MemTensor/MemOS.git",
+    "commit": "f90187acfaad112e43be13d6f66cdbcfedc127f6",
+    "local_path": "baselines/memos",
+    "ignored": true,
+    "install": "python -m pip install -e baselines/memos",
+    "local_modifications_required": false
+  },
+  "memskill": {
+    "repository": "https://github.com/ViktorAxelsen/MemSkill.git",
+    "commit": "9907c35f8cc71684d06a1f00e0b9c5c4a7b12c4c",
+    "local_path": "baselines/memskill",
+    "ignored": true,
+    "install": "python -m pip install -r baselines/memskill/requirements.txt",
+    "local_modifications_required": false
+  }
+}

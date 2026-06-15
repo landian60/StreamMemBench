@@ -1,0 +1,5 @@
+evaluation:
+  items_path: data/streammembench_v1_en/evidence_tasks/A1_JAKE/DAY1.clean.json
+  max_items: 1
+system:
+  lang: en

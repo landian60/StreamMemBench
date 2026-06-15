@@ -1,0 +1,12 @@
+memory_systems:
+  memoryos:
+    path: baselines/memoryos/memoryos-pypi
+    user_id: streammembench
+    state_dir: results/memory_state/memoryos
+    llm:
+      model: ${MEMORY_LLM_MODEL:-deepseek-v4-pro}
+      base_url: ${MEMORY_LLM_BASE_URL:-https://api.deepseek.com}
+      api_key: ${MEMORY_LLM_API_KEY:-}
+    embedding:
+      model: ${MEMORY_EMBEDDING_MODEL:-BAAI/bge-m3}
+      kwargs: {}

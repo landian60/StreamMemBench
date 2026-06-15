@@ -1,0 +1,7 @@
+retrieval:
+  top_k: 3
+language: en
+llm:
+  api_key: "${DEEPSEEK_API_KEY}"
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-chat"

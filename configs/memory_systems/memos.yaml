@@ -1,0 +1,14 @@
+memory_systems:
+  memos:
+    path: baselines/memos/src
+    user_id: streammembench
+    top_k: 10
+    max_turns_window: 20
+    llm:
+      model: ${MEMORY_LLM_MODEL:-deepseek-v4-pro}
+      base_url: ${MEMORY_LLM_BASE_URL:-https://api.deepseek.com}
+      api_key: ${MEMORY_LLM_API_KEY:-}
+      max_tokens: 8192
+    embedding:
+      model: ${MEMORY_EMBEDDING_MODEL:-BAAI/bge-m3}
+      dims: 1024

@@ -1,0 +1,49 @@
+{
+  "name": "streammembench_v1",
+  "schema_version": 1,
+  "language": "en",
+  "description": "English StreamMemBench v1 data with public evidence/task/feedback schema fields.",
+  "source": {
+    "source_dataset": "EgoLife",
+    "source_release": "lmms-lab/EgoLife",
+    "stream_segments": "Processed EgoLife participant-day events converted into five-minute StreamMemBench windows.",
+    "evidence_tasks": "English StreamMemBench evidence-anchor and task outputs released under data/streammembench_v1_en/evidence_tasks."
+  },
+  "license": {
+    "code": "MIT",
+    "data": "Derived from EgoLife; data redistribution terms must follow upstream EgoLife license and Hugging Face access terms."
+  },
+  "counts": {
+    "participants": 6,
+    "days": 7,
+    "segment_files": 42,
+    "stream_segments": 3347,
+    "total_stream_segments": 3347,
+    "segments_with_evidence_task_items": 2854,
+    "segments_without_evidence_task_items": 493,
+    "empty_text_stream_segments": 0,
+    "empty_observation_stream_segments": 0,
+    "evidence_task_files": 42,
+    "evidence_task_items": 2854,
+    "zero_anchor_evidence_task_items": 0,
+    "evidence_anchors": 8107,
+    "tasks": 16214
+  },
+  "participants": [
+    "A1_JAKE",
+    "A2_ALICE",
+    "A3_TASHA",
+    "A4_LUCIA",
+    "A5_KATRINA",
+    "A6_SHURE"
+  ],
+  "days": [
+    "DAY1",
+    "DAY2",
+    "DAY3",
+    "DAY4",
+    "DAY5",
+    "DAY6",
+    "DAY7"
+  ]
+}

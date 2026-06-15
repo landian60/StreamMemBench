@@ -1,0 +1,11 @@
+memory_systems:
+  a_mem:
+    path: baselines/a-mem
+    user_id: streammembench
+    evo_threshold: 100
+    llm:
+      model: ${MEMORY_LLM_MODEL:-deepseek-v4-pro}
+      base_url: ${MEMORY_LLM_BASE_URL:-https://api.deepseek.com}
+      api_key: ${MEMORY_LLM_API_KEY:-}
+    embedding:
+      model: ${MEMORY_EMBEDDING_MODEL:-BAAI/bge-m3}

@@ -1,0 +1,19 @@
+evaluation:
+  # 语言切换: zh = 中文 (默认), en = 英文
+  # 英文数据集时改为 language: en, 并将下面两个 prompt 路径改为 prompts/evaluation/...
+  # language: en
+  items_glob: data/streammembench_v1/evidence_tasks/**/*.clean.json
+  timeline_glob: data/streammembench_v1/segments/**/*.json
+  fidelity_mode: saved_records
+  judge: llm
+  judge_runs: 3
+  ingest_retries: 2
+  user_simulator_prompt: prompts/zh/evaluation/user_feedback_simulator.md
+  fidelity_prompt: prompts/zh/evaluation/memory_fidelity_auditor.md
+
+llm:
+  model: ${LLM_MODEL:-deepseek-v4-pro}
+  base_url: ${LLM_BASE_URL:-https://api.deepseek.com}
+  api_key: ${LLM_API_KEY:-}
+  timeout_s: 180
+  max_tokens: 8192

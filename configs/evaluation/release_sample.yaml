@@ -1,0 +1,6 @@
+evaluation:
+  items_glob: data/streammembench_v1/evidence_tasks/**/*.clean.json
+  max_items: 12
+  fidelity_mode: saved_records
+  judge: deterministic
+  judge_runs: 1

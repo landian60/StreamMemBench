@@ -1,0 +1,8 @@
+memory_systems:
+  memskill:
+    path: baselines/memskill
+    top_k: 10
+    retriever: BAAI/bge-m3
+    embedding:
+      model: BAAI/bge-m3
+      dims: 1024

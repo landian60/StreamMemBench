@@ -1,0 +1,9 @@
+dataset:
+  name: streammembench_v1
+  schema_version: 1
+  source_dataset: EgoLife
+  source_release: lmms-lab/EgoLife
+  root: data/streammembench_v1
+  segment_glob: segments/**/*.json
+  evidence_task_glob: evidence_tasks/**/*.clean.json
+  metadata_path: data/streammembench_v1/metadata.json

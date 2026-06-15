@@ -1,0 +1,8 @@
+evaluation:
+  items_path: data/streammembench_v1/evidence_tasks/A1_JAKE/DAY1.clean.json
+  timeline_glob: data/streammembench_v1/segments/A1_JAKE/DAY1.json
+  max_items: 1
+  fidelity_mode: saved_records
+  judge: deterministic
+  judge_runs: 1
+  ingest_retries: 1

@@ -1,0 +1,6 @@
+memory_systems:
+  evermemos:
+    user_id: streammembench
+    base_url: ${EVERMEMOS_BASE_URL:-http://localhost:8006}
+    store_timeout_s: ${EVERMEMOS_STORE_TIMEOUT:-300}
+    retrieve_timeout_s: ${EVERMEMOS_RETRIEVE_TIMEOUT:-60}
