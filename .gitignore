@@ -9,7 +9,6 @@ htmlcov/
 .env
 .memos/
 baselines/mem0/
-baselines/a-mem/
 baselines/evermemos/
 baselines/memoryos/
 baselines/memos/
@@ -27,3 +26,7 @@ data/streammembench_v1/construction_logs/
 scripts/
 tests/
 examples/
+!baselines/a-mem/tests/
+!baselines/a-mem/tests/**
+!baselines/a-mem/examples/
+!baselines/a-mem/examples/**

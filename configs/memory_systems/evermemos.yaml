@@ -1,3 +1,6 @@
+retrieval:
+  top_k: 10
+
 memory_systems:
   evermemos:
     user_id: streammembench

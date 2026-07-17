@@ -100,9 +100,10 @@ part of the no-key smoke path. When no native Mem0 config is provided,
 
 Other third-party systems are connected through their own system files:
 
-- `a_mem`: loads `agentic_memory.memory_system.AgenticMemorySystem` from the
-  installed package or ignored `baselines/a-mem`, writes first-person records with
-  `add_note`, and retrieves with `search_agentic`.
+- `a_mem`: loads the exact experiment-specific source vendored at
+  `baselines/a-mem`, based on upstream `ceffb860` with the compatibility changes
+  recorded in `baselines/sources.json`; it writes first-person records with
+  `add_note` and retrieves with `search_agentic`.
 - `memos`: loads `memos.MOS` from ignored `baselines/memos`, builds a default textual memory cube, writes
   first-person records through the MemOS reader when available, and retrieves
   with `MOS.search`.

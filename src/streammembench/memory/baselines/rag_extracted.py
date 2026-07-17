@@ -379,7 +379,7 @@ class _BaseRagSystem(MemorySystem):
         ]
 
     def generate_response(self, user_request: str) -> str:
-        matches = self.retrieve_memory(user_request, top_k=3)
+        matches = self.retrieve_memory(user_request, top_k=self.retrieval_top_k)
         feedback_notes = [item.feedback for item in self._interactions if item.feedback]
         if not matches and not feedback_notes:
             return _STR.get(self.lang, _STR["en"])["no_memory"]

@@ -374,7 +374,7 @@ class MemOSSystem(MemorySystem):
         }
 
     def generate_response(self, user_request: str) -> str:
-        records = self.retrieve_memory(user_request, top_k=3)
+        records = self.retrieve_memory(user_request, top_k=self.retrieval_top_k)
         context = "\n".join(f"- {record['text']}" for record in records if record.get("text"))
         s = _STR.get(self.lang, _STR["en"])
         if not context:
@@ -401,7 +401,7 @@ class MemOSSystem(MemorySystem):
         feedback: str,
         history: list[dict[str, str]] | None = None,
     ) -> str:
-        records = self.retrieve_memory(user_request, top_k=3)
+        records = self.retrieve_memory(user_request, top_k=self.retrieval_top_k)
         context = "\n".join(f"- {record['text']}" for record in records if record.get("text"))
         s = _STR.get(self.lang, _STR["en"])
         system_prompt = s["feedback_system_prompt"].format(person=self._last_person)

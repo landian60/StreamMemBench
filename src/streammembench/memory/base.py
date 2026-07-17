@@ -47,6 +47,14 @@ class MemorySystem(ABC):
     def lang(self) -> str:
         return str(self.config.get("language", "zh"))
 
+    @property
+    def retrieval_top_k(self) -> int:
+        """Return the configured answer-time retrieval budget."""
+        retrieval = self.config.get("retrieval", {})
+        if not isinstance(retrieval, dict):
+            return 10
+        return max(1, int(retrieval.get("top_k", 10)))
+
     @abstractmethod
     def add_stream_to_memory(self, segment: StreamSegment | dict[str, Any]) -> None:
         """Add one first-person stream segment to the memory system."""

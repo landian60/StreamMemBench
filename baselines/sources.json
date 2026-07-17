@@ -1,11 +1,13 @@
 {
   "a_mem": {
     "repository": "https://github.com/agiresearch/A-mem.git",
-    "commit": "086e5ea2e4773e8f3659e53aba062e7bedf804e5",
+    "upstream_commit": "ceffb860f0712bbae97b184d440df62bc910ca8d",
+    "experiment_revision": "086e5ea2e4773e8f3659e53aba062e7bedf804e5",
     "local_path": "baselines/a-mem",
-    "ignored": true,
+    "vendored": true,
+    "ignored": false,
     "install": "python -m pip install -e baselines/a-mem",
-    "local_modifications_required": false
+    "local_modifications_required": true
   },
   "evermemos": {
     "repository": "https://github.com/lipps/EverMemOS.git",

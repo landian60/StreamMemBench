@@ -30,9 +30,10 @@ streammembench reproduce --system rag_extracted --config configs/evaluation/rele
 
 `streammembench reproduce` runs a configured evaluation, writes the per-item JSONL results, and writes an aggregate summary. It is intended to reproduce benchmark runs; any presentation artifact can be generated separately from these result files if needed.
 
-The repository does not commit third-party memory-system implementations.
-Install released packages or clone pinned upstream sources into ignored
-directories under `baselines/`; the adapters are implemented under
+The exact experiment-specific A-Mem source is committed under
+`baselines/a-mem`. Other third-party systems must be installed from released
+packages or cloned at their pinned upstream revisions into ignored directories
+under `baselines/`; the adapters are implemented under
 `src/streammembench/memory/systems/`. Expected source revisions and install
 commands are recorded in `baselines/sources.json`. Missing dependencies,
 credentials, model files, or service endpoints fail with an explicit

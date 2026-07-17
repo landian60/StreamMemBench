@@ -371,7 +371,7 @@ class Mem0System(MemorySystem):
         }
 
     def generate_response(self, user_request: str) -> str:
-        matches = self.retrieve_memory(user_request, top_k=3)
+        matches = self.retrieve_memory(user_request, top_k=self.retrieval_top_k)
         feedback_notes = [item.feedback for item in self._interactions if item.feedback]
         s = _STR.get(self.lang, _STR["en"])
         if not matches and not feedback_notes:
@@ -408,7 +408,10 @@ class Mem0System(MemorySystem):
         feedback: str,
         history: list[dict[str, str]] | None = None,
     ) -> str:
-        matches = self.retrieve_memory(f"{user_request}\n{feedback}".strip(), top_k=3)
+        matches = self.retrieve_memory(
+            f"{user_request}\n{feedback}".strip(),
+            top_k=self.retrieval_top_k,
+        )
         context = "\n".join(f"- {item['text']}" for item in matches if item.get("text"))
         s = _STR.get(self.lang, _STR["en"])
         system_prompt = s["feedback_system_prompt"]

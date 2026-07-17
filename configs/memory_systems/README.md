@@ -7,6 +7,9 @@ then run through `src/streammembench/memory/systems/`.
 
 `streammembench eval` and `streammembench reproduce` automatically load the registered config file for the selected system and merge it with the main benchmark config. Use `--system-config` to override this path for a local experiment.
 
+The paper reproduction configs set `retrieval.top_k: 10`. Adapters use this
+same budget for both the initial answer and the feedback-conditioned answer.
+
 Registered systems:
 
 - `rag_raw`

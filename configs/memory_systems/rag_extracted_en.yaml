@@ -1,5 +1,5 @@
 retrieval:
-  top_k: 3
+  top_k: 10
 language: en
 llm:
   api_key: "${DEEPSEEK_API_KEY}"
